@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "math": {
+      "command": "python",
+      "args": ["/app/fixtures/stdio_math/server.py"]
+    },
+    "echo": {
+      "command": "python",
+      "args": ["/app/fixtures/stdio_echo/server.py"]
+    },
+    "many": {
+      "command": "python",
+      "args": ["/app/fixtures/stdio_many_tools/server.py"]
+    }
+  }
+}

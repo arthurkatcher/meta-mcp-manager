@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "math": {
+      "command": "python",
+      "args": ["fixtures/stdio_math/server.py"]
+    },
+    "echo": {
+      "command": "python",
+      "args": ["fixtures/stdio_echo/server.py"]
+    },
+    "many": {
+      "command": "python",
+      "args": ["fixtures/stdio_many_tools/server.py"]
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {}
+    },
+    "deepwiki": {
+      "url": "https://mcp.deepwiki.com/mcp",
+      "headers": {}
+    }
+  }
+}

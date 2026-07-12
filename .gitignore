@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Runtime / local secrets
+data/
+*.db
+*.db-shm
+*.db-wal
+*.migrated
+token.key
+.env
+.env.*
+!.env.example
+.mcp.json
+mcp.json
+eval-report.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs & local eval dumps (keep scripts, drop ad-hoc reports)
+logs/
+hardcore-eval-*.json

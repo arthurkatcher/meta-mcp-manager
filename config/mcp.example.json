@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "math": {
+      "command": "python",
+      "args": ["fixtures/stdio_math/server.py"]
+    },
+    "echo": {
+      "command": "python",
+      "args": ["fixtures/stdio_echo/server.py"]
+    },
+    "many": {
+      "command": "python",
+      "args": ["fixtures/stdio_many_tools/server.py"]
+    },
+    "http-time": {
+      "url": "http://127.0.0.1:9100/mcp",
+      "headers": {}
+    }
+  }
+}
